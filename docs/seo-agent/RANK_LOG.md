@@ -20,3 +20,16 @@ Weekly measurements by the SEO agent. Market: Google UK (en).
 | 2026-11-23 | yoga retreat london, weekend yoga retreat, yoga retreat france, sound bath retreat, yoga retreat italy, forest bathing retreat, tuscany yoga retreat, yoga retreat near london | no impressions | GSC | 4 of 7 |
 
 Indexed 2026-11-23: `/`, `/schwarzwald/`, `/provence/`, `/london/`. Not indexed: `/tuscany/` and `/swiss-alps/` (Discovered – not indexed), `/tv/` (Crawled – not indexed).
+| 2026-11-30 | the flowscape | — (SERP skipped: 3 OpenSEO credits left) | — | 6 of 9 |
+| 2026-11-30 | flowscape | 15.4 (40 impr.) ↑ from 34.3 | GSC | 6 of 9 |
+| 2026-11-30 | followscape / flowescape | 9.5 (2 impr.) / 5 (1 impr.) | GSC | 6 of 9 |
+| 2026-11-30 | yoga retreat provence | 56.2 (13 impr.) ↑ from 70.9 | GSC | 6 of 9 |
+| 2026-11-30 | yoga retreat provence france | 61.5 (6 impr.) ↑ from 62.3 | GSC | 6 of 9 |
+| 2026-11-30 | provence retreats | 78.4 (15 impr.) = | GSC | 6 of 9 |
+| 2026-11-30 | wellness retreat provence | 80.2 (13 impr.) ↑ from 81.1 | GSC | 6 of 9 |
+| 2026-11-30 | yoga weekend london | 38 (2 impr.) new | GSC | 6 of 9 |
+| 2026-11-30 | blackforest yoga | 76.3 (3 impr.) new | GSC | 6 of 9 |
+| 2026-11-30 | Pages: / 12.4 (61 impr.), /london/ 12.5 (13 impr., 1 click), /schwarzwald/ 24.6 (15 impr.), /provence/ 63 (63 impr.) | — | GSC | 6 of 9 |
+| 2026-11-30 | yoga retreat london, weekend yoga retreat, yoga retreat france, sound bath retreat, yoga retreat italy, forest bathing retreat, tuscany yoga retreat, yoga retreat near london | no impressions | GSC | 6 of 9 |
+
+Indexed 2026-11-30 (URL Inspection): `/`, `/schwarzwald/`, `/provence/`, `/london/`, `/tuscany/`, `/tv/`. Not indexed: `/swiss-alps/` (URL is unknown to Google), `/privacy.html` and `/terms.html` (Discovered – not indexed). Journal pages not yet live (PRs #2/#3 unmerged). Live homepage still shows the Event `startDate` rich-result ERROR, which PR #3 fixes.
