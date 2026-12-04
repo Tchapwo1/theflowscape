@@ -128,7 +128,7 @@
 
   function renderCatalog() {
     if (!gridEl) return;
-    gridEl.innerHTML = '';
+    gridEl.replaceChildren();
 
     const q = searchQuery.toLowerCase().trim();
     const filtered = allVideos.filter(video => {
@@ -202,7 +202,7 @@
       modalSanctuaryLink.textContent = `Explore ${video.sanctuary_label || 'Sanctuary'} ↗`;
     }
 
-    modalStage.innerHTML = '';
+    modalStage.replaceChildren();
 
     if (video.source_type === 'youtube') {
       const ytId = parseYouTubeId(video.video_url);
@@ -236,13 +236,16 @@
 
     modal.classList.add('open');
     document.body.style.overflow = 'hidden';
+    // Keep keyboard and screen-reader focus inside the open theater (aria-modal alone doesn't)
+    for (const el of document.body.children) { if (el !== modal) el.inert = true; }
     if (modalClose) modalClose.focus();
   }
 
   function closeTheater() {
     if (!modal || !modalStage) return;
     modal.classList.remove('open');
-    modalStage.innerHTML = ''; // Halts YouTube or MP4 audio/bandwidth instantly
+    for (const el of document.body.children) el.inert = false;
+    modalStage.replaceChildren(); // Halts YouTube or MP4 audio/bandwidth instantly
     document.body.style.overflow = '';
     if (lastFocusedTrigger && typeof lastFocusedTrigger.focus === 'function') {
       lastFocusedTrigger.focus();

@@ -38,7 +38,7 @@
 
     // Build indicator dots
     if (dotsWrap) {
-      dotsWrap.innerHTML = "";
+      dotsWrap.replaceChildren();
     }
     var dots = cards.map(function (card, i) {
       var b = document.createElement("button");
