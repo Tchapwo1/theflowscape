@@ -16,6 +16,14 @@
     </image:image>
   </url>
 
+  <!-- Waitlist landing page -->
+  <url>
+    <loc>https://theflowscape.com/waitlist/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- Destination 1: Schwarzwald (Germany) -->
   <url>
     <loc>https://theflowscape.com/schwarzwald/</loc>

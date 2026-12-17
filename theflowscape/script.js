@@ -241,46 +241,41 @@ if (form) {
       SubmittedAt: new Date().toISOString()
     };
 
+    // Save the signup to the Flowscape waitlist (Supabase, insert-only for the public)
+    const locMap = { Schwarzwald: 'black-forest', Provence: 'south-of-france', London: 'london', Future: 'tuscany' };
+    const consentBox = document.getElementById('circle-consent');
+    if (form.querySelector('input[name="website_check"]')?.value) return; // bot
+    if (consentBox && !consentBox.checked) {
+      if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = 'Request Priority Circle Membership ↗'; }
+      form.removeAttribute('aria-busy');
+      if (destError) { destError.textContent = 'Please tick the consent box so we can email you the dates.'; destError.style.display = 'block'; }
+      return;
+    }
+    const SB_KEY = 'sb_publishable_PUrTwQFrky2_QG430THVyQ_pfsAauY9';
+    let saved = false;
     try {
-      // 1. Attempt edge worker serverless concierge API (Cloudflare Worker)
-      const edgePromise = fetch('/api/inquiry', {
+      const r = await fetch('https://lfxziywgwqedxehzcqtx.supabase.co/rest/v1/flowscape_waitlist', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { apikey: SB_KEY, Authorization: 'Bearer ' + SB_KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
         body: JSON.stringify({
-          name: nameVal,
           email: emailVal,
-          destination: destinations,
-          accommodations: guests,
-          season: season,
-          website_check: form.querySelector('input[name="website_check"]')?.value || '',
+          first_name: nameVal.split(' ')[0].slice(0, 80) || null,
+          locations: Array.from(destElements).map(el => locMap[el.value] || el.value.toLowerCase()).slice(0, 6),
+          source: (document.referrer ? new URL(document.referrer).hostname : 'direct').slice(0, 80),
+          page: '/#circle',
+          consent: true
         })
       });
-
-      // 2. Fallback to FormSubmit if offline or running outside Worker
-      const response = await edgePromise;
-      if (!response.ok) {
-        await fetch('https://formsubmit.co/ajax/bermondish@gmail.com', {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'Accept': 'application/json'
-          },
-          body: JSON.stringify(payload)
-        });
-      }
+      saved = r.ok;
     } catch (err) {
-      try {
-        await fetch('https://formsubmit.co/ajax/bermondish@gmail.com', {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'Accept': 'application/json'
-          },
-          body: JSON.stringify(payload)
-        });
-      } catch (fallbackErr) {
-        console.warn('Priority Circle intake offline fallback recorded:', fallbackErr);
-      }
+      saved = false;
+    }
+
+    if (!saved) {
+      form.removeAttribute('aria-busy');
+      if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = 'Request Priority Circle Membership ↗'; }
+      if (emailError) { emailError.textContent = 'Something went wrong saving your details. Please try again in a moment.'; emailError.style.display = 'block'; }
+      return;
     }
 
     // Success State
