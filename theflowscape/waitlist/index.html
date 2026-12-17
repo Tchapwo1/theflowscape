@@ -13,7 +13,7 @@
   <meta property="og:url" content="https://theflowscape.com/waitlist/">
   <meta property="og:title" content="Five days to come back stronger | The Flowscape">
   <meta property="og:description" content="Yoga, ecstatic dance and massage. London, South of France, Black Forest, Tuscany. 2027 dates soon: join the waitlist.">
-  <meta property="og:image" content="https://theflowscape.com/images/waitlist/lake.jpg">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1200&h=630&q=85">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -67,24 +67,26 @@
     .hp{position:absolute;left:-5000px}
 
     .hero-img{aspect-ratio:4/5;overflow:hidden;border-radius:2px;background:var(--sand)}
-    .hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+    .hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
 
     .rhythm{background:var(--forest);color:#f4eee6;padding:88px 6%}
     .rhythm .in{max-width:1360px;margin:0 auto}
     .rhythm h2{font-size:clamp(30px,3.6vw,46px);margin-bottom:40px}
     .rhythm h2 em{color:#e8b4a8}
-    .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .trio figure{margin:0}
-    .trio .ph{aspect-ratio:4/5;overflow:hidden;border-radius:2px}
-    .trio img{width:100%;height:100%;object-fit:cover}
-    .trio figcaption{font-family:"Playfair Display",Georgia,serif;font-size:26px;margin-top:14px}
-    .trio figcaption small{display:block;font-family:"DM Sans",sans-serif;font-size:14px;color:#b9b6ab;margin-top:2px}
+    .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;border-top:1px solid rgba(244,238,230,.18);padding-top:36px}
+    .trio .word{font-family:"Playfair Display",Georgia,serif;font-size:clamp(34px,4vw,52px);margin:0;line-height:1}
+    .trio .sub{color:#b9b6ab;margin:10px 0 0}
 
-    .places{padding:88px 6%;max-width:1360px;margin:0 auto;display:grid;grid-template-columns:1fr 1.6fr;gap:56px;align-items:center}
+    .places{padding:88px 6%;max-width:1360px;margin:0 auto}
+    .places-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:36px}
     .places h2{font-size:clamp(30px,3.6vw,46px)}
-    .places p{color:var(--muted)}
-    .places .ph{overflow:hidden;border-radius:2px}
-    .again{display:inline-block;margin-top:18px;font-weight:600;color:var(--red);text-decoration:none;border-bottom:1px solid currentColor}
+    .places-head p{color:var(--muted);max-width:26em;margin:0}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{text-decoration:none}
+    .card .ph{aspect-ratio:4/5;overflow:hidden;border-radius:2px;background:var(--sand)}
+    .card img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+    .card:hover img{transform:scale(1.04)}
+    .card span{display:block;margin-top:12px;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
 
     footer{border-top:1px solid var(--line);padding:28px 6%;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--muted)}
     footer a{text-decoration:none}footer a:hover{color:var(--ink)}
@@ -92,9 +94,8 @@
     @media (max-width:880px){
       .hero{grid-template-columns:1fr;gap:36px;padding-top:8px}
       .hero-img{order:-1;aspect-ratio:16/11}
-      .trio{grid-template-columns:1fr;gap:28px}
-      .trio .ph{aspect-ratio:16/11}
-      .places{grid-template-columns:1fr;gap:28px}
+      .trio{grid-template-columns:1fr;gap:22px}
+      .cards{grid-template-columns:repeat(2,1fr)}
       header nav{display:none}
     }
     @media (max-width:420px){.row{grid-template-columns:1fr}}
@@ -153,7 +154,7 @@
         </div>
       </div>
       <div class="hero-img">
-        <img src="/images/waitlist/lake.jpg" width="1280" height="720" alt="A woman in cream linen meditates on a wooden deck facing a misty forest lake at sunrise." fetchpriority="high">
+        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1100&q=80" srcset="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=78 700w, https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1100&q=80 1100w, https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1500&q=80 1500w" sizes="(max-width:880px) 100vw, 52vw" width="1100" height="1375" alt="A person meditates cross-legged on a wooden deck as the sun rises through the palms." fetchpriority="high">
       </div>
     </section>
 
@@ -161,29 +162,24 @@
       <div class="in">
         <h2 id="rhythm-h">One rhythm, <em>three movements.</em></h2>
         <div class="trio">
-          <figure>
-            <div class="ph"><img src="/images/waitlist/move.jpg" width="1280" height="720" loading="lazy" alt="A group holds a warrior yoga pose on a terrace among olive trees at sunset."></div>
-            <figcaption>Move.<small>Yoga at sunrise.</small></figcaption>
-          </figure>
-          <figure>
-            <div class="ph"><img src="/images/waitlist/release.jpg" width="1280" height="720" loading="lazy" alt="People dance freely with eyes closed in a timber barn lit by warm string lights."></div>
-            <figcaption>Release.<small>Ecstatic dance at dusk.</small></figcaption>
-          </figure>
-          <figure>
-            <div class="ph"><img src="/images/waitlist/restore.jpg" width="1280" height="720" loading="lazy" alt="A guest rests on a massage table by an open garden window."></div>
-            <figcaption>Restore.<small>Massage, and real rest.</small></figcaption>
-          </figure>
+          <div><p class="word">Move.</p><p class="sub">Yoga at sunrise.</p></div>
+          <div><p class="word">Release.</p><p class="sub">Ecstatic dance at dusk.</p></div>
+          <div><p class="word">Restore.</p><p class="sub">Massage, and real rest.</p></div>
         </div>
       </div>
     </section>
 
     <section class="places" aria-labelledby="places-h">
-      <div>
+      <div class="places-head">
         <h2 id="places-h">Four places.<br><em>2027 dates soon.</em></h2>
         <p>Five days each, in small groups. Join the waitlist and the dates come to you first.</p>
-        <a class="again" href="#join">Join the waitlist</a>
       </div>
-      <div class="ph"><img src="/images/waitlist/places.jpg" width="1280" height="720" loading="lazy" alt="Four landscapes: a London garden square, a lavender field in the South of France, a misty Black Forest valley and Tuscan cypress hills."></div>
+      <div class="cards">
+        <a class="card" href="#join" data-loc="london"><div class="ph"><img src="/images/gallery-london.jpg" width="516" height="368" loading="lazy" alt="Tower Bridge in London under a pale sky."></div><span>London</span></a>
+        <a class="card" href="#join" data-loc="south-of-france"><div class="ph"><img src="/images/gallery-provence.jpg" width="521" height="374" loading="lazy" alt="A lavender field at sunset in the South of France."></div><span>South of France</span></a>
+        <a class="card" href="#join" data-loc="black-forest"><div class="ph"><img src="/images/gallery-schwarzwald.jpg" width="512" height="367" loading="lazy" alt="Tall pines beside a still lake in a misty forest valley."></div><span>Black Forest</span></a>
+        <a class="card" href="#join" data-loc="tuscany"><div class="ph"><img src="https://images.unsplash.com/photo-1528114039593-4366cc08227d?auto=format&fit=crop&w=600&h=430&q=75" width="600" height="430" loading="lazy" alt="Florence's rooftops and cathedral dome seen from the Tuscan hills."></div><span>Tuscany</span></a>
+      </div>
     </section>
   </main>
 
@@ -203,6 +199,13 @@
     // Pre-select a location from ?location=tuscany (used by Pinterest and Instagram links)
     var pre = (params.get('location') || '').toLowerCase();
     if (pre) form.querySelectorAll('input[name=loc]').forEach(function (c) { if (c.value === pre) c.checked = true; });
+
+    document.querySelectorAll('.card').forEach(function (a) {
+      a.addEventListener('click', function () {
+        var box = form.querySelector('input[name=loc][value="' + a.dataset.loc + '"]');
+        if (box) box.checked = true;
+      });
+    });
 
     var source = params.get('src') || params.get('utm_source') || (document.referrer ? new URL(document.referrer).hostname : 'direct');
 
