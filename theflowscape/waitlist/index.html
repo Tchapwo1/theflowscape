@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1a231e">
+  <title>Join the Waitlist | The Flowscape 5-Day Retreats, 2027</title>
+  <meta name="description" content="5-day retreats to come back stronger: yoga, ecstatic dance and massage in London, the South of France, the Black Forest and Tuscany. Join the waitlist to hear the 2027 dates first.">
+  <link rel="canonical" href="https://theflowscape.com/waitlist/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Flowscape">
+  <meta property="og:url" content="https://theflowscape.com/waitlist/">
+  <meta property="og:title" content="Five days to come back stronger | The Flowscape">
+  <meta property="og:description" content="Yoga, ecstatic dance and massage. London, South of France, Black Forest, Tuscany. 2027 dates soon: join the waitlist.">
+  <meta property="og:image" content="https://theflowscape.com/images/waitlist/lake.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root{--cream:#fbf9f4;--sand:#f4eee6;--ink:#1f2622;--forest:#1a231e;--red:#b42d32;--muted:#6b6f69;--line:#e4ddd1}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+    img{display:block;max-width:100%}
+    a{color:inherit}
+    .skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:#fff;padding:8px 12px;z-index:10}
+
+    header{display:flex;align-items:center;justify-content:space-between;padding:22px 6%}
+    .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+    .brand b{font-weight:600;font-size:12px;letter-spacing:.28em}
+    header nav a{font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
+    header nav a:hover{color:var(--ink)}
+
+    .hero{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;padding:24px 6% 88px;max-width:1360px;margin:0 auto}
+    .kicker{font-size:11px;letter-spacing:.26em;font-weight:600;color:var(--red);text-transform:uppercase;margin:0 0 18px}
+    h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spacing:-.03em;line-height:1.08;margin:0}
+    h1{font-size:clamp(40px,5.6vw,72px)}
+    h1 em,h2 em{color:var(--red)}
+    .lead{font-size:18px;color:var(--muted);margin:20px 0 32px;max-width:30em}
+
+    form{display:grid;gap:14px;max-width:460px}
+    .row{display:grid;grid-template-columns:1fr 1.4fr;gap:10px}
+    label.f{display:grid;gap:6px;font-size:12px;letter-spacing:.06em;color:var(--muted)}
+    input[type=text],input[type=email]{width:100%;font:inherit;font-size:16px;padding:14px 16px;border:1px solid var(--line);border-radius:2px;background:#fff;color:var(--ink)}
+    input:focus-visible,button:focus-visible,.chip input:focus-visible+span{outline:2px solid var(--red);outline-offset:2px}
+    fieldset{border:0;padding:0;margin:4px 0 0}
+    legend{font-size:12px;letter-spacing:.06em;color:var(--muted);margin-bottom:8px}
+    .chips{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{position:relative}
+    .chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+    .chip span{display:inline-block;padding:9px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:#fff;transition:.15s}
+    .chip input:checked+span{background:var(--forest);border-color:var(--forest);color:#f4eee6}
+    .consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted)}
+    .consent input{margin-top:3px;width:16px;height:16px;accent-color:var(--red)}
+    button{font:inherit;font-weight:600;letter-spacing:.04em;padding:16px 22px;border:0;border-radius:2px;background:var(--red);color:#fff;cursor:pointer;transition:background .15s}
+    button:hover{background:#9e2226}
+    button[disabled]{opacity:.6;cursor:wait}
+    .note{font-size:12px;color:var(--muted);margin:2px 0 0}
+    .msg{font-size:14px;margin:0;min-height:1em}
+    .msg.err{color:var(--red)}
+    .done{display:none;padding:28px 0}
+    .done h2{font-size:34px;margin-bottom:12px}
+    .done p{color:var(--muted);margin:0}
+    .is-done form{display:none}.is-done .done{display:block}
+    .hp{position:absolute;left:-5000px}
+
+    .hero-img{aspect-ratio:4/5;overflow:hidden;border-radius:2px;background:var(--sand)}
+    .hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+
+    .rhythm{background:var(--forest);color:#f4eee6;padding:88px 6%}
+    .rhythm .in{max-width:1360px;margin:0 auto}
+    .rhythm h2{font-size:clamp(30px,3.6vw,46px);margin-bottom:40px}
+    .rhythm h2 em{color:#e8b4a8}
+    .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .trio figure{margin:0}
+    .trio .ph{aspect-ratio:4/5;overflow:hidden;border-radius:2px}
+    .trio img{width:100%;height:100%;object-fit:cover}
+    .trio figcaption{font-family:"Playfair Display",Georgia,serif;font-size:26px;margin-top:14px}
+    .trio figcaption small{display:block;font-family:"DM Sans",sans-serif;font-size:14px;color:#b9b6ab;margin-top:2px}
+
+    .places{padding:88px 6%;max-width:1360px;margin:0 auto;display:grid;grid-template-columns:1fr 1.6fr;gap:56px;align-items:center}
+    .places h2{font-size:clamp(30px,3.6vw,46px)}
+    .places p{color:var(--muted)}
+    .places .ph{overflow:hidden;border-radius:2px}
+    .again{display:inline-block;margin-top:18px;font-weight:600;color:var(--red);text-decoration:none;border-bottom:1px solid currentColor}
+
+    footer{border-top:1px solid var(--line);padding:28px 6%;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--muted)}
+    footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr;gap:36px;padding-top:8px}
+      .hero-img{order:-1;aspect-ratio:16/11}
+      .trio{grid-template-columns:1fr;gap:28px}
+      .trio .ph{aspect-ratio:16/11}
+      .places{grid-template-columns:1fr;gap:28px}
+      header nav{display:none}
+    }
+    @media (max-width:420px){.row{grid-template-columns:1fr}}
+    @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#join">Skip to the waitlist form</a>
+  <header>
+    <a class="brand" href="/" aria-label="The Flowscape home">
+      <svg viewBox="0 0 100 100" width="30" height="30" aria-hidden="true"><g transform="translate(50,52) scale(.55)"><path d="M -50 40 C -20 48, 20 48, 50 40 C 30 50, -30 50, -50 40 Z" fill="#b42d32" opacity=".75"/><path d="M 0 35 C -35 28, -70 8, -65 -16 C -54 -10, -25 12, 0 35 Z" fill="#b42d32" opacity=".85"/><path d="M 0 35 C 35 28, 70 8, 65 -16 C 54 -10, 25 12, 0 35 Z" fill="#b42d32" opacity=".85"/><path d="M 0 35 C -28 18, -48 -10, -38 -36 C -25 -20, -12 12, 0 35 Z" fill="#b42d32"/><path d="M 0 35 C 28 18, 48 -10, 38 -36 C 25 -20, 12 12, 0 35 Z" fill="#b42d32"/><path d="M 0 35 C -18 8, -20 -32, 0 -58 C 20 -32, 18 8, 0 35 Z" fill="#b42d32"/></g></svg>
+      <b>THE FLOWSCAPE</b>
+    </a>
+    <nav><a href="/">Explore the retreats</a></nav>
+  </header>
+
+  <main>
+    <section class="hero" id="join">
+      <div class="copy" id="copy">
+        <p class="kicker">2027 dates · Waitlist</p>
+        <h1>Five days to come back <em>stronger.</em></h1>
+        <p class="lead">Yoga, ecstatic dance and massage, and nothing else to think about. London, the South of France, the Black Forest and Tuscany.</p>
+
+        <form id="wl" novalidate>
+          <div class="row">
+            <label class="f">First name
+              <input type="text" name="first_name" autocomplete="given-name" maxlength="80">
+            </label>
+            <label class="f">Email
+              <input type="email" name="email" autocomplete="email" required maxlength="254">
+            </label>
+          </div>
+          <fieldset>
+            <legend>Where would you go? Pick any.</legend>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="loc" value="london"><span>London</span></label>
+              <label class="chip"><input type="checkbox" name="loc" value="south-of-france"><span>South of France</span></label>
+              <label class="chip"><input type="checkbox" name="loc" value="black-forest"><span>Black Forest</span></label>
+              <label class="chip"><input type="checkbox" name="loc" value="tuscany"><span>Tuscany</span></label>
+            </div>
+          </fieldset>
+          <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label class="consent">
+            <input type="checkbox" name="consent" required>
+            <span>Email me the retreat dates and news from The Flowscape. Unsubscribe any time. <a href="/privacy.html">Privacy</a></span>
+          </label>
+          <button type="submit">Join the waitlist</button>
+          <p class="msg" id="msg" role="status" aria-live="polite"></p>
+          <p class="note">You'll hear the 2027 dates before they're public. No deposit, no obligation.</p>
+        </form>
+
+        <div class="done" id="done" tabindex="-1">
+          <p class="kicker">You're on the list</p>
+          <h2>See you on the <em>other side.</em></h2>
+          <p>We'll email you the dates first. Until then, breathe out.</p>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="/images/waitlist/lake.jpg" width="1280" height="720" alt="A woman in cream linen meditates on a wooden deck facing a misty forest lake at sunrise." fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="rhythm" aria-labelledby="rhythm-h">
+      <div class="in">
+        <h2 id="rhythm-h">One rhythm, <em>three movements.</em></h2>
+        <div class="trio">
+          <figure>
+            <div class="ph"><img src="/images/waitlist/move.jpg" width="1280" height="720" loading="lazy" alt="A group holds a warrior yoga pose on a terrace among olive trees at sunset."></div>
+            <figcaption>Move.<small>Yoga at sunrise.</small></figcaption>
+          </figure>
+          <figure>
+            <div class="ph"><img src="/images/waitlist/release.jpg" width="1280" height="720" loading="lazy" alt="People dance freely with eyes closed in a timber barn lit by warm string lights."></div>
+            <figcaption>Release.<small>Ecstatic dance at dusk.</small></figcaption>
+          </figure>
+          <figure>
+            <div class="ph"><img src="/images/waitlist/restore.jpg" width="1280" height="720" loading="lazy" alt="A guest rests on a massage table by an open garden window."></div>
+            <figcaption>Restore.<small>Massage, and real rest.</small></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="places" aria-labelledby="places-h">
+      <div>
+        <h2 id="places-h">Four places.<br><em>2027 dates soon.</em></h2>
+        <p>Five days each, in small groups. Join the waitlist and the dates come to you first.</p>
+        <a class="again" href="#join">Join the waitlist</a>
+      </div>
+      <div class="ph"><img src="/images/waitlist/places.jpg" width="1280" height="720" loading="lazy" alt="Four landscapes: a London garden square, a lavender field in the South of France, a misty Black Forest valley and Tuscan cypress hills."></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 The Flowscape</span>
+    <span><a href="/">Home</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></span>
+  </footer>
+
+  <script>
+  (function () {
+    var SB_URL = 'https://lfxziywgwqedxehzcqtx.supabase.co/rest/v1/flowscape_waitlist';
+    var SB_KEY = 'sb_publishable_PUrTwQFrky2_QG430THVyQ_pfsAauY9';
+    var form = document.getElementById('wl');
+    var msg = document.getElementById('msg');
+    var params = new URLSearchParams(location.search);
+
+    // Pre-select a location from ?location=tuscany (used by Pinterest and Instagram links)
+    var pre = (params.get('location') || '').toLowerCase();
+    if (pre) form.querySelectorAll('input[name=loc]').forEach(function (c) { if (c.value === pre) c.checked = true; });
+
+    var source = params.get('src') || params.get('utm_source') || (document.referrer ? new URL(document.referrer).hostname : 'direct');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      msg.textContent = ''; msg.className = 'msg';
+      var email = form.email.value.trim();
+      if (form.company.value) return; // bot
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = 'Please enter a valid email address.'; msg.className = 'msg err'; form.email.focus(); return; }
+      if (!form.consent.checked) { msg.textContent = 'Please tick the box so we can email you the dates.'; msg.className = 'msg err'; form.consent.focus(); return; }
+      var locs = Array.prototype.map.call(form.querySelectorAll('input[name=loc]:checked'), function (c) { return c.value; });
+      var btn = form.querySelector('button'); btn.disabled = true; btn.textContent = 'Joining…';
+      fetch(SB_URL, {
+        method: 'POST',
+        headers: { 'apikey': SB_KEY, 'Authorization': 'Bearer ' + SB_KEY, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
+        body: JSON.stringify({ email: email, first_name: form.first_name.value.trim() || null, locations: locs, source: String(source).slice(0, 80), page: '/waitlist/', consent: true })
+      }).then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        document.getElementById('copy').classList.add('is-done');
+        document.getElementById('done').focus();
+      }).catch(function () {
+        msg.textContent = 'Something went wrong. Please try again in a moment.'; msg.className = 'msg err';
+        btn.disabled = false; btn.textContent = 'Join the waitlist';
+      });
+    });
+  })();
+  </script>
+</body>
+</html>
